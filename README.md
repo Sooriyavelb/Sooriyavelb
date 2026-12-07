@@ -3,12 +3,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:000000,50:003B8E,100:000000&text=Sooriyavel%20B&fontSize=48&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=Aspiring%20AI%20Engineer%20%7C%20Python%20%7C%20Deep%20Learning%20%7C%20Generative%20AI&descSize=17&descAlignY=55" width="100%" />
 
-<!-- ========== PROFILE VIEWS ========== -->
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sooriyavelb&label=Profile%20Views&color=007BFF&style=flat-square" alt="Profile Views" />
-</p>
-
 <!-- ========== ABOUT ME ========== -->
 
 
