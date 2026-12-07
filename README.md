@@ -32,12 +32,9 @@ I'm an aspiring AI Engineer passionate about Artificial Intelligence and emergin
 ## 📊 GitHub Stats & Trophies
 
 <p align="center">
-  <img height="180" src="https://streak-stats.demolab.com/?user=sooriyavelb&theme=highcontrast&ring=2196F3&fire=00BFFF&currStreakLabel=2196F3&sideLabels=FFFFFF&border=1565C0" alt="GitHub Streak" />
+  <img height="180" src="https://streak-stats.demolab.com/?user=sooriyavelb&theme=highcontrast&ring=2196F3&fire=00BFFF&currStreakLabel=2196F3&sideLabels=FFFFFF&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=sooriyavelb&theme=darkhub&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
-</p>
 
 <!-- ========== TECHNOLOGIES ========== -->
 
