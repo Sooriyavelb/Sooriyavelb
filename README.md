@@ -11,14 +11,10 @@
 
 <!-- ========== ABOUT ME ========== -->
 
+
 ## 👨‍💻 About Me
 
-- Passionate about Artificial Intelligence and emerging technologies.
-- Interested in building intelligent, data-driven applications.
-- Enjoy solving problems through programming and logical thinking.
-- Experienced in developing Python-based applications and data analysis projects.
-- Interested in Machine Learning, Deep Learning and Generative AI.
-- Exploring innovative solutions to real-world problems.
+I'm an aspiring AI Engineer passionate about Artificial Intelligence and emerging technologies. I enjoy building intelligent, data-driven applications and solving real-world problems through programming and logical thinking. With an interest in software development, data analytics, and AI-powered solutions, I focus on turning ideas into practical applications. I value continuous improvement, creativity, and building technology that makes a meaningful impact.
 
 <!-- ========== FOCUS AREAS ========== -->
 
@@ -47,42 +43,35 @@
 
 ## 🛠️ Languages & Tools
 
-### 💻 Programming Languages
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=java" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=cpp" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=js" />
-</p>
+<table width="100%" align="center" border="0" cellspacing="0" cellpadding="15">
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <h3>💻 Programming Languages</h3>
+      <img src="https://skillicons.dev/icons?i=python,java,cpp,js&perline=4" />
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <h3>🎨 Frontend Development</h3>
+      <img src="https://skillicons.dev/icons?i=html,css,react&perline=3" />
+    </td>
+  </tr>
 
-### 🎨 Frontend Development
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <h3>🗄️ Databases</h3>
+      <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,firebase&perline=5" />
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <h3>⚙️ Tools & Platforms</h3>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+      &nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="48" height="48" alt="Jupyter" />
+      &nbsp;&nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" width="48" height="48" alt="Streamlit" />
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=css" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=react" />
-</p>
-
-### 🗄️ Databases
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=postgres" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=mongodb" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=sqlite" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=firebase" />
-</p>
-
-### ⚙️ Tools & Platforms
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=github" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=vscode" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=jupyter" />&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=streamlit" />
-</p>
 
 <!-- ========== CONNECT WITH ME ========== -->
 
@@ -102,17 +91,6 @@
   </a>
 </p>
 
-<!-- ========== CONTRIBUTION SNAKE ========== -->
-
-## 🐍 My Contributions
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" width="100%" />
-  </picture>
-</p>
 
 <!-- ========== FOOTER ========== -->
 
