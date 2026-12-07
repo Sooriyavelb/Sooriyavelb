@@ -36,8 +36,6 @@
 ## 📊 GitHub Stats & Trophies
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sooriyavelb&show_icons=true&theme=transparent&title_color=2196F3&text_color=FFFFFF&icon_color=00BFFF&border_color=1565C0&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-
   <img height="180" src="https://streak-stats.demolab.com/?user=sooriyavelb&theme=highcontrast&ring=2196F3&fire=00BFFF&currStreakLabel=2196F3&sideLabels=FFFFFF&border=1565C0" alt="GitHub Streak" />
 </p>
 
@@ -52,33 +50,38 @@
 ### 💻 Programming Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,js" />
+  <img src="https://skillicons.dev/icons?i=python" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=java" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=cpp" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=js" />
 </p>
 
 ### 🎨 Frontend Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react" />
+  <img src="https://skillicons.dev/icons?i=html" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=css" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=react" />
 </p>
 
 ### 🗄️ Databases
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,firebase" />
+  <img src="https://skillicons.dev/icons?i=mysql" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=postgres" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=mongodb" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=sqlite" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=firebase" />
 </p>
 
 ### ⚙️ Tools & Platforms
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,streamlit" />
-</p>
-
-<!-- ========== MOST USED LANGUAGES ========== -->
-
-## 📈 Most Used Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sooriyavelb&layout=compact&theme=transparent&title_color=2196F3&text_color=FFFFFF&border_color=1565C0&langs_count=8" alt="Most Used Languages" />
+  <img src="https://skillicons.dev/icons?i=git" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=github" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=vscode" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=jupyter" />&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=streamlit" />
 </p>
 
 <!-- ========== CONNECT WITH ME ========== -->
